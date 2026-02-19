@@ -9,7 +9,7 @@ public class HibernateUtil {
 
     static {
         try {
-            // Carga hibernate.cfg.xml y construye SessionFactory
+
             Configuration configuration = new Configuration();
             configuration.configure();
             sessionFactory = configuration.buildSessionFactory();
